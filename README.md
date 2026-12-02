@@ -3,8 +3,8 @@
 A deliberately broken CI pipeline, and the fix. Kept as a worked example of the
 service I sell: a red build diagnosed, repaired, and proven green.
 
-- **Broken run:** `<paste link to the failing Actions run on broken.yml>`
-- **Fixed run:** `<paste link to the passing Actions run on fixed.yml>`
+- **Broken run:** https://github.com/nikhilpatidar/ci-rescue-demo/actions/runs/46992444606
+- **Fixed run:** https://github.com/nikhilpatidar/ci-rescue-demo/actions/runs/46992444632
 
 Same tests. Same commit range. One red, one green.
 
